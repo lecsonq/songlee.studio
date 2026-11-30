@@ -142,7 +142,6 @@ a:visited {
 }
 
 
-
 /* image contents */
 
 .content {
@@ -172,11 +171,41 @@ a:visited {
   object-fit: contain;
 }
 
-.multiple-images {
+.three-rows {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0px;
+  align-items: flex-start;
+}
+
+.three-rows img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.particles-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 0px;
+  align-items: flex-start;
+}
+
+.particles-row img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.original-copy-row {
   display: flex;
   flex-direction: row;
-  gap: 10px;
+  gap: 0px;
   align-items: flex-start;
+  margin: 200px 200px;
+}
+
+.original-copy-row img {
+  width: 100%;
+  aspect-ratio: 3/4;
 }
 
 .four-columns {

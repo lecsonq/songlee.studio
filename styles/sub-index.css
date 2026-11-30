@@ -1,13 +1,14 @@
 a.sub-title {
-color: rgba(0, 0, 0, 0.7);
-text-decoration: none;
-display: inline-block;
-font-size: 16px;
-line-height: 15px;
+  color: rgba(0, 0, 0, 0.7);
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  line-height: 15px;
+  transition: color 0.25s ease-in-out;
 }
 
 a.sub-title:hover {
-  background-color: rgba(172, 194, 185, 0.25)
+  color: rgba(90, 132, 112, 0.774);
 }
 
 .small-letter {
