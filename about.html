@@ -9,65 +9,128 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
+    <style>
+      summary {
+        cursor: pointer;
+        font-size: 12px;
+        list-style: none;
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      details[open] summary {
+        font-weight: bold;
+      }
+
+      summary::before {
+        content: "🞻";
+        font-family: "Noto Sans Symbols 2", sans-serif;
+        display: inline-block;
+        font-size: 12px;
+        margin-right: 5px;
+        color: rgba(0, 0, 0, 0.7);
+      }
+
+      summary:hover::before {
+        color: rgba(90, 132, 112, 0.774);
+        transition: color 0.25s ease-in-out;
+      }
+      
+      details[open] summary {
+        font-weight: normal;
+      }
+
+      details[open] summary::before {
+        content: "🞻";
+        font-family: "Noto Sans Symbols 2", sans-serif;
+        display: inline-block;
+        font-size: 12px;
+        margin-right: 5px;
+        color: rgba(90, 132, 112, 0.774);
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+    </style>
   </head>
   <body style="margin: 23px";>
     <a class="back-link" href="index.html">←</a>
-    <div class="section" style="margin-bottom: 100px; margin-top: 50px;">
+    <div class="section" style="margin-bottom: 50px; margin-top: 50px;">
       <div class="about-text">
         Song Lee is a visual artist currently based in Seoul. Her work explores the intersection of photography, printmaking, and painting, often blurring the boundaries between two-dimensional and three-dimensional forms. Through her practice, she investigates the materiality of image and its relationship to space.
       </div>
       <div class="about-text">
         <span class="noto-sans-symbols-2-regular" style="color: rgba(90, 132, 112, 0.774);">&#128955;</span><br>
-          This website presents a range of visual outcomes arising from my ongoing interest in the image. Its structure—PAGE, OBJECT and SPACE—explores the relationships between dimensions and the processes through which images are made and transformed.<br>
+          <p>This website presents a range of visual outcomes arising from my ongoing interest in the image. Its structure—PAGE, OBJECT and SPACE—explores the relationships between dimensions and the processes through which images are made and transformed.<br>
           PAGE brings together works conceived as individual sheets, where photography or painting functions as both medium and subject. These inherently flat surfaces sometimes extend into three-dimensional forms through the use of supporting structures.<br>
           OBJECT explores the opposite process: three-dimensional objects are compressed into two-dimensional images through photography. It focuses on the translation of tangible forms onto seemingly illusory surfaces, and the interplay between objects and light.<br>
           SPACE presents works in their spatial contexts, where images and objects extend beyond their immediate forms to engage with their surroundings and the audience.
+        </p>
       </div>
       <h2 style="margin-bottom: 4px">contact<h2>
       <a href="mailto:sonqlec@gmail.com" class="link">sonqlec@gmail.com</a>
       <br><br>
       <h2>photography<h2>seelong.studio
-      <a class="link" href="https://www.seelong.studio/">
+      <a class="link" target="_blank" href="https://www.seelong.studio/">
         <svg xmlns="http://w3.org" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
           <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
           <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
         </svg></a>
+      <br><br>
+      <h2 style="margin-bottom: 4px">writings<h2>more about works <a class="link" target="_blank" href="https://docs.google.com/document/d/11oO90vFEGK7JpQWGkkLyggb1aGwOFtnqdIoLwwt6Fd4/edit?usp=sharing"><svg xmlns="http://w3.org" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+          <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
+          <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
+        </svg></a>
+      </h2>
     </div>
     <div class="section">
-      <h1>Exhibitions</h1>
-      <p>
-        2024<br>
-        Group Exhibition [The Poetics of reverie], Yongfoo Gallery, Shanghai<br><br>
-        2023<br>
-        Group Exhibition [Hoarders], The Shophouse, HK<br>
-        Group Exhibition [Night Boat], Fitzrovia Gallery, London<br>
-        MA Degree Show, Royal College of Art, London<br><br>
-        2021<br>
-        Solo Exhibition [TESTAMENT], 100-0 Gallery, Seoul<br><br>
-        2019<br>
-        BA Degree Show [Mille-Feuille], Hongik University, Seoul<br>
-      </p>
-    </div>
-    <div class="section">
-      <h1>Interviews</h1>
-      <p>
-        2023<br>
-        Collecting Small Wonders
-        <a class="link" href="https://www.obscura-magazine.com/all/stories/art/song-lee/">
-          <svg xmlns="http://w3.org" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-            <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
-            <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
-          </svg>
-        </a>
-      </p>
-    </div>
-    <div class="section" style="padding-bottom: 160px;">
-      <h1>Education</h1>
-      <p>
-        2022 — 2023<br>MA Painting, Royal College of Art, UK<br><br>
-        2015 — 2019<br>BA Printmaking, Hongik University, KR
-      </p>
-    </div>
+    <details>
+      <summary><span class="sr-only">CV</span></summary>
+        <div class="section">
+          <h1>Exhibitions</h1>
+          <p>
+            2024<br>
+            Group Exhibition [The Poetics of reverie], Yongfoo Gallery, Shanghai<br><br>
+            2023<br>
+            Group Exhibition [Hoarders], The Shophouse, HK<br>
+            Group Exhibition [Night Boat], Fitzrovia Gallery, London<br>
+            MA Degree Show, Royal College of Art, London<br><br>
+            2021<br>
+            Solo Exhibition [TESTAMENT], 100-0 Gallery, Seoul<br><br>
+            2019<br>
+            BA Degree Show [Mille-Feuille], Hongik University, Seoul<br>
+          </p>
+        </div>
+        <div class="section">
+          <h1>Interviews</h1>
+          <p>
+            2023<br>
+            Collecting Small Wonders
+            <a class="link" target="_blank" href="https://www.obscura-magazine.com/all/stories/art/song-lee/">
+              <svg xmlns="http://w3.org" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z"/>
+                <path d="M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z"/>
+              </svg>
+            </a>
+          </p>
+        </div>
+        <div class="section">
+          <h1>Education</h1>
+          <p>
+            2022 — 2023<br>MA Painting, Royal College of Art, UK<br><br>
+            2015 — 2019<br>BA Printmaking, Hongik University, KR
+          </p>
+        </div>
+    </details>
+   
     <footer class="footer">
       © <span id="year"></span> Song Lee
     </footer>
