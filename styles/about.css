@@ -73,7 +73,7 @@ p {
 }
 
 .section {
-  padding-bottom: 40px;
+  padding-bottom: 50px;
 }
 
 
@@ -150,4 +150,54 @@ a.back-link {
 
 .link:hover {
   color: rgba(90, 132, 112, 0.774);
+}
+
+/* summary */
+
+summary {
+  cursor: pointer;
+  font-size: 12px;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] summary {
+  font-weight: bold;
+}
+
+summary::before {
+  content: "🞻";
+  font-family: "Noto Sans Symbols 2", sans-serif;
+  display: inline-block;
+  font-size: 12px;
+  margin-right: 5px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+summary:hover::before {
+  color: rgba(90, 132, 112, 0.774);
+  transition: color 0.25s ease-in-out;
+}
+
+details[open] summary {
+  font-weight: normal;
+}
+
+details[open] summary::before {
+  content: "🞻";
+  font-family: "Noto Sans Symbols 2", sans-serif;
+  display: inline-block;
+  font-size: 12px;
+  margin-right: 5px;
+  color: rgba(90, 132, 112, 0.774);
+}
+
+.sr-only {
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: authentic-sans90, sans-serif;
+  color:  rgba(0, 0, 0, 0.7)
 }
